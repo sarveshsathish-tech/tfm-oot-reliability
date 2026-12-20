@@ -1,12 +1,12 @@
 # Out-of-Time Reliability of Tabular Foundation Models for Fraud and Credit Risk
 
-**Do new AI models for spreadsheet data keep giving honest risk probabilities when the real world shifts from month to month?**
+**Evaluating whether tabular foundation models keep calibrated probabilities and stable decision thresholds as fraud and credit patterns shift over time.**
 
 > **Project status:** Week 1 pilot complete on IEEE-CIS Fraud (590,540 transactions) with CPU baselines (Logistic Regression and tuned LightGBM) and 22 passing leakage/metric tests. Tabular foundation models (TabPFN-3.5, TabICLv2, TabDPT) are scaffolded and queued for GPU runs next. No TFM results are claimed yet.
 
 ---
 
-## Plain-English Overview
+## Overview
 
 Banks, payment networks, and lenders run machine learning models on structured tables (transactions, credit histories, account activity) to answer questions like:
 
@@ -40,7 +40,7 @@ The full pre-registered hypotheses, statistical plan, and ablations live in [pro
 
 ## What We Measure (and Why It Matters)
 
-| Metric | Plain-English Meaning | Why Risk Teams Care |
+| Metric | What It Measures | Why Risk Teams Care |
 |---|---|---|
 | **ROC-AUC / PR-AUC** | How well the model ranks risky cases above safe ones | Standard headline accuracy, especially PR-AUC when fraud is rare (1% to 4%) |
 | **Brier Score & ECE** | How close predicted probabilities are to true outcomes | Measures whether "10% predicted risk" actually means 10% real risk |
@@ -51,7 +51,7 @@ The full pre-registered hypotheses, statistical plan, and ablations live in [pro
 
 ---
 
-## Early Takeaway from the Week 1 Pilot (IEEE-CIS Fraud)
+## Key Findings So Far (IEEE-CIS Pilot)
 
 Before running foundation models on GPUs, we built the full leakage-audited benchmark and ran baselines on **590,540 real IEEE-CIS fraud transactions** across three future test months (March, April, May 2018):
 
