@@ -1,0 +1,505 @@
+{
+  "file": {
+    "path": "data/raw/ieee_fraud_detection/dataset.parquet",
+    "sha256": "22d1ab229422a9e3e9be460baa7b9198f98fbb7ce13271603c505d6a515bb3da",
+    "expected_sha256": "22d1ab229422a9e3e9be460baa7b9198f98fbb7ce13271603c505d6a515bb3da",
+    "rows": 590540,
+    "columns": 436,
+    "checksum_ok": true
+  },
+  "features": {
+    "model_input_features": 431,
+    "numeric": 382,
+    "categorical": 49,
+    "categorical_names": [
+      "ProductCD",
+      "card1",
+      "card2",
+      "card3",
+      "card4",
+      "card5",
+      "card6",
+      "addr1",
+      "addr2",
+      "P_emaildomain",
+      "R_emaildomain",
+      "M1",
+      "M2",
+      "M3",
+      "M4",
+      "M5",
+      "M6",
+      "M7",
+      "M8",
+      "M9",
+      "id_12",
+      "id_13",
+      "id_14",
+      "id_15",
+      "id_16",
+      "id_17",
+      "id_18",
+      "id_19",
+      "id_20",
+      "id_21",
+      "id_22",
+      "id_23",
+      "id_24",
+      "id_25",
+      "id_26",
+      "id_27",
+      "id_28",
+      "id_29",
+      "id_30",
+      "id_31",
+      "id_32",
+      "id_33",
+      "id_34",
+      "id_35",
+      "id_36",
+      "id_37",
+      "id_38",
+      "DeviceType",
+      "DeviceInfo"
+    ],
+    "excluded_from_inputs": [
+      "TransactionID",
+      "Transaction_date",
+      "day",
+      "uid",
+      "isFraud"
+    ],
+    "beyondarena_feature_count_note": "BeyondArena counts 433 features including day and uid; both are excluded here."
+  },
+  "missingness": {
+    "overall_fraction_433_features": 0.4521461939833359,
+    "columns_by_missing_fraction": {
+      "(-0.01, 0.0]": 18,
+      "(0.0, 0.01]": 91,
+      "(0.01, 0.1]": 1,
+      "(0.1, 0.5]": 109,
+      "(0.5, 0.9]": 202,
+      "(0.9, 0.99]": 3,
+      "(0.99, 1.0]": 9
+    },
+    "top10_most_missing": {
+      "id_24": 0.992,
+      "id_25": 0.9913,
+      "id_07": 0.9913,
+      "id_08": 0.9913,
+      "id_21": 0.9913,
+      "id_26": 0.9913,
+      "id_23": 0.9912,
+      "id_27": 0.9912,
+      "id_22": 0.9912,
+      "dist2": 0.9363
+    }
+  },
+  "categorical_cardinality": {
+    "card1": 13553,
+    "DeviceInfo": 1786,
+    "id_19": 522,
+    "card2": 500,
+    "id_21": 490,
+    "id_20": 394,
+    "id_25": 341,
+    "addr1": 332,
+    "id_33": 260,
+    "id_31": 130,
+    "card5": 119,
+    "card3": 114,
+    "id_17": 104,
+    "id_26": 95,
+    "id_30": 75,
+    "addr2": 74,
+    "R_emaildomain": 60,
+    "P_emaildomain": 59,
+    "id_13": 54,
+    "id_14": 25,
+    "id_22": 25,
+    "id_18": 18,
+    "id_24": 12,
+    "ProductCD": 5,
+    "card4": 4,
+    "card6": 4,
+    "id_32": 4,
+    "id_34": 4,
+    "M4": 3,
+    "id_15": 3,
+    "id_23": 3,
+    "M1": 2,
+    "M2": 2,
+    "M3": 2,
+    "M5": 2,
+    "M6": 2,
+    "M7": 2,
+    "M8": 2,
+    "M9": 2,
+    "id_12": 2,
+    "id_16": 2,
+    "id_27": 2,
+    "id_28": 2,
+    "id_29": 2,
+    "id_35": 2,
+    "id_36": 2,
+    "id_37": 2,
+    "id_38": 2,
+    "DeviceType": 2
+  },
+  "high_cardinality_ge_100": {
+    "card1": 13553,
+    "DeviceInfo": 1786,
+    "id_19": 522,
+    "card2": 500,
+    "id_21": 490,
+    "id_20": 394,
+    "id_25": 341,
+    "addr1": 332,
+    "id_33": 260,
+    "id_31": 130,
+    "card5": 119,
+    "card3": 114,
+    "id_17": 104
+  },
+  "time": {
+    "min": "2017-12-01 00:00:00",
+    "max": "2018-05-31 23:58:51",
+    "sorted_by_time": true
+  },
+  "monthly": {
+    "2017-12": {
+      "rows": 137321,
+      "frauds": 3550,
+      "fraud_rate": 0.02585183620859155
+    },
+    "2018-01": {
+      "rows": 92585,
+      "frauds": 3705,
+      "fraud_rate": 0.0400172814170762
+    },
+    "2018-02": {
+      "rows": 86021,
+      "frauds": 3447,
+      "fraud_rate": 0.04007161042071122
+    },
+    "2018-03": {
+      "rows": 101632,
+      "frauds": 4019,
+      "fraud_rate": 0.03954463161209068
+    },
+    "2018-04": {
+      "rows": 83655,
+      "frauds": 2828,
+      "fraud_rate": 0.03380551072858765
+    },
+    "2018-05": {
+      "rows": 89326,
+      "frauds": 3114,
+      "fraud_rate": 0.03486107068490697
+    }
+  },
+  "weekly": [
+    {
+      "week_index": 0,
+      "start": "2017-12-01",
+      "rows": 27596,
+      "fraud_rate": 0.029134657196695172
+    },
+    {
+      "week_index": 1,
+      "start": "2017-12-08",
+      "rows": 28463,
+      "fraud_rate": 0.02519059832062678
+    },
+    {
+      "week_index": 2,
+      "start": "2017-12-15",
+      "rows": 35701,
+      "fraud_rate": 0.02434105487241254
+    },
+    {
+      "week_index": 3,
+      "start": "2017-12-22",
+      "rows": 34906,
+      "fraud_rate": 0.02074141981321263
+    },
+    {
+      "week_index": 4,
+      "start": "2017-12-29",
+      "rows": 24539,
+      "fraud_rate": 0.036228045152614206
+    },
+    {
+      "week_index": 5,
+      "start": "2018-01-05",
+      "rows": 20919,
+      "fraud_rate": 0.038386156126009846
+    },
+    {
+      "week_index": 6,
+      "start": "2018-01-12",
+      "rows": 20564,
+      "fraud_rate": 0.04002139661544447
+    },
+    {
+      "week_index": 7,
+      "start": "2018-01-19",
+      "rows": 19761,
+      "fraud_rate": 0.043621274227012806
+    },
+    {
+      "week_index": 8,
+      "start": "2018-01-26",
+      "rows": 21432,
+      "fraud_rate": 0.04325307950727884
+    },
+    {
+      "week_index": 9,
+      "start": "2018-02-02",
+      "rows": 22534,
+      "fraud_rate": 0.0441998757433212
+    },
+    {
+      "week_index": 10,
+      "start": "2018-02-09",
+      "rows": 20953,
+      "fraud_rate": 0.04199875912757123
+    },
+    {
+      "week_index": 11,
+      "start": "2018-02-16",
+      "rows": 20175,
+      "fraud_rate": 0.033506815365551425
+    },
+    {
+      "week_index": 12,
+      "start": "2018-02-23",
+      "rows": 22391,
+      "fraud_rate": 0.0407306507078737
+    },
+    {
+      "week_index": 13,
+      "start": "2018-03-02",
+      "rows": 27429,
+      "fraud_rate": 0.03222866309380583
+    },
+    {
+      "week_index": 14,
+      "start": "2018-03-09",
+      "rows": 21269,
+      "fraud_rate": 0.03375805162442992
+    },
+    {
+      "week_index": 15,
+      "start": "2018-03-16",
+      "rows": 20891,
+      "fraud_rate": 0.0414532573835623
+    },
+    {
+      "week_index": 16,
+      "start": "2018-03-23",
+      "rows": 21078,
+      "fraud_rate": 0.05071638675396148
+    },
+    {
+      "week_index": 17,
+      "start": "2018-03-30",
+      "rows": 23575,
+      "fraud_rate": 0.03533404029692471
+    },
+    {
+      "week_index": 18,
+      "start": "2018-04-06",
+      "rows": 19258,
+      "fraud_rate": 0.03775054522795721
+    },
+    {
+      "week_index": 19,
+      "start": "2018-04-13",
+      "rows": 18572,
+      "fraud_rate": 0.03289898772345466
+    },
+    {
+      "week_index": 20,
+      "start": "2018-04-20",
+      "rows": 18549,
+      "fraud_rate": 0.03444929645803008
+    },
+    {
+      "week_index": 21,
+      "start": "2018-04-27",
+      "rows": 21443,
+      "fraud_rate": 0.030779275287972765
+    },
+    {
+      "week_index": 22,
+      "start": "2018-05-04",
+      "rows": 19811,
+      "fraud_rate": 0.02851950936348493
+    },
+    {
+      "week_index": 23,
+      "start": "2018-05-11",
+      "rows": 21038,
+      "fraud_rate": 0.034651582850080805
+    },
+    {
+      "week_index": 24,
+      "start": "2018-05-18",
+      "rows": 19941,
+      "fraud_rate": 0.036758437390301386
+    },
+    {
+      "week_index": 25,
+      "start": "2018-05-25",
+      "rows": 17752,
+      "fraud_rate": 0.042079765660207304
+    }
+  ],
+  "day_column": {
+    "corr_with_time": 1.0,
+    "min": 1.0,
+    "max": 182.99920138888888,
+    "monotonic": true
+  },
+  "uid_column": {
+    "missing_fraction": 0.15652792359535342,
+    "n_unique": 306173,
+    "equals_TransactionID_fraction": 0.5184627628949775,
+    "spearman_with_time": 0.8095350273230782,
+    "uids_with_pure_label_fraction": 0.9997485081963465
+  },
+  "label": {
+    "positives": 20663,
+    "positive_rate": 0.03499000914417313
+  },
+  "splits": [
+    {
+      "split": "test_2018_03",
+      "fit_rows": 137321,
+      "fit_start": "2017-12-01 00:00:00",
+      "fit_end": "2017-12-31 23:59:54",
+      "fit_pos_rate": 0.02585183620859155,
+      "val_rows": 92585,
+      "val_start": "2018-01-01 00:00:05",
+      "val_end": "2018-01-31 23:59:53",
+      "val_pos_rate": 0.0400172814170762,
+      "gap_rows": 86021,
+      "gap_start": "2018-02-01 00:00:08",
+      "gap_end": "2018-02-28 23:59:54",
+      "gap_pos_rate": 0.04007161042071122,
+      "test_rows": 101632,
+      "test_start": "2018-03-01 00:00:02",
+      "test_end": "2018-03-31 23:59:57",
+      "test_pos_rate": 0.03954463161209068
+    },
+    {
+      "split": "test_2018_04",
+      "fit_rows": 229906,
+      "fit_start": "2017-12-01 00:00:00",
+      "fit_end": "2018-01-31 23:59:53",
+      "fit_pos_rate": 0.03155637521421799,
+      "val_rows": 86021,
+      "val_start": "2018-02-01 00:00:08",
+      "val_end": "2018-02-28 23:59:54",
+      "val_pos_rate": 0.04007161042071122,
+      "gap_rows": 101632,
+      "gap_start": "2018-03-01 00:00:02",
+      "gap_end": "2018-03-31 23:59:57",
+      "gap_pos_rate": 0.03954463161209068,
+      "test_rows": 83655,
+      "test_start": "2018-04-01 00:00:26",
+      "test_end": "2018-04-30 23:59:48",
+      "test_pos_rate": 0.03380551072858765
+    },
+    {
+      "split": "test_2018_05",
+      "fit_rows": 315927,
+      "fit_start": "2017-12-01 00:00:00",
+      "fit_end": "2018-02-28 23:59:54",
+      "fit_pos_rate": 0.03387491414155802,
+      "val_rows": 101632,
+      "val_start": "2018-03-01 00:00:02",
+      "val_end": "2018-03-31 23:59:57",
+      "val_pos_rate": 0.03954463161209068,
+      "gap_rows": 83655,
+      "gap_start": "2018-04-01 00:00:26",
+      "gap_end": "2018-04-30 23:59:48",
+      "gap_pos_rate": 0.03380551072858765,
+      "test_rows": 89326,
+      "test_start": "2018-05-01 00:00:10",
+      "test_end": "2018-05-31 23:58:51",
+      "test_pos_rate": 0.03486107068490697
+    }
+  ],
+  "beyondarena_stored_split_check": [
+    {
+      "beyondarena_repeat": "0",
+      "train_rows": 417559,
+      "test_rows": 89326,
+      "train_months": [
+        "2017-12",
+        "2018-01",
+        "2018-02",
+        "2018-03"
+      ],
+      "test_months": [
+        "2018-05"
+      ],
+      "train_before_test": true,
+      "identical_to_our_split": "test_2018_05"
+    },
+    {
+      "beyondarena_repeat": "1",
+      "train_rows": 315927,
+      "test_rows": 83655,
+      "train_months": [
+        "2017-12",
+        "2018-01",
+        "2018-02"
+      ],
+      "test_months": [
+        "2018-04"
+      ],
+      "train_before_test": true,
+      "identical_to_our_split": "test_2018_04"
+    },
+    {
+      "beyondarena_repeat": "2",
+      "train_rows": 229906,
+      "test_rows": 101632,
+      "train_months": [
+        "2017-12",
+        "2018-01"
+      ],
+      "test_months": [
+        "2018-03"
+      ],
+      "train_before_test": true,
+      "identical_to_our_split": "test_2018_03"
+    }
+  ],
+  "preprocessing_leakage_checks": {
+    "linear_medians_unchanged": true,
+    "linear_means_stds_unchanged": true,
+    "linear_vocabs_unchanged": true,
+    "tree_category_maps_unchanged": true,
+    "future_only_category_unseen_maps_to_missing": true,
+    "excluded_columns_not_in_inputs": true
+  },
+  "d_columns": {
+    "n": 15,
+    "with_negative_values": [
+      "D4",
+      "D6",
+      "D7",
+      "D8",
+      "D10",
+      "D11",
+      "D12",
+      "D13",
+      "D14",
+      "D15"
+    ]
+  }
+}

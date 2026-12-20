@@ -1,0 +1,12 @@
+numpy==2.5.5
+pandas==3.1.2
+pyarrow==26.0.1
+scikit-learn==1.10.0
+scipy==1.18.1
+lightgbm==4.7.0
+xgboost==3.4.1
+catboost==1.2.10
+pyyaml==6.0.5
+psutil==7.2.2
+matplotlib==3.11.2
+pytest>=8

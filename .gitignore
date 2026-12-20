@@ -1,0 +1,38 @@
+# Data: never commit raw or processed datasets (IEEE-CIS, Home Credit, BAF are non-redistributable)
+/data/
+!/data/.gitkeep
+*.parquet
+*.csv
+*.csv.gz
+*.zip
+*.feather
+*.arrow
+# Predictions are derived from non-redistributable data; keep them local
+results/**/predictions/
+results/**/*.pred.parquet
+# Model checkpoints and weights
+checkpoints/
+/models/
+*.ckpt
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.pkl
+*.joblib
+*.txt.model
+catboost_info/
+# Environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+
+# keep result summaries (CSV/JSON/logs); predictions stay ignored
+!results/**/*.csv
+!results/**/*.json
+!results/**/*.log
+results/**/predictions/

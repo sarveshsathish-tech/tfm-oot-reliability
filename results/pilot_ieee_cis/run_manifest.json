@@ -1,0 +1,189 @@
+{
+  "run_finished_local": "2026-12-20 16:03:02 CST",
+  "python": "3.12.16",
+  "platform": "Linux-6.12.115+-x86_64-with-glibc2.41",
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "sklearn": "1.10.0",
+    "lightgbm": "4.7.0",
+    "xgboost": "3.4.1",
+    "catboost": "1.2.10"
+  },
+  "models": [
+    "logreg",
+    "lightgbm"
+  ],
+  "seeds": [
+    0,
+    1
+  ],
+  "features": {
+    "numeric": 382,
+    "categorical": 49,
+    "excluded": [
+      "TransactionID",
+      "Transaction_date",
+      "day",
+      "uid",
+      "isFraud"
+    ]
+  },
+  "splits": [
+    {
+      "split": "test_2018_03",
+      "fit_rows": 137321,
+      "fit_start": "2017-12-01 00:00:00",
+      "fit_end": "2017-12-31 23:59:54",
+      "fit_pos_rate": 0.02585183620859155,
+      "val_rows": 92585,
+      "val_start": "2018-01-01 00:00:05",
+      "val_end": "2018-01-31 23:59:53",
+      "val_pos_rate": 0.0400172814170762,
+      "gap_rows": 86021,
+      "gap_start": "2018-02-01 00:00:08",
+      "gap_end": "2018-02-28 23:59:54",
+      "gap_pos_rate": 0.04007161042071122,
+      "test_rows": 101632,
+      "test_start": "2018-03-01 00:00:02",
+      "test_end": "2018-03-31 23:59:57",
+      "test_pos_rate": 0.03954463161209068
+    },
+    {
+      "split": "test_2018_04",
+      "fit_rows": 229906,
+      "fit_start": "2017-12-01 00:00:00",
+      "fit_end": "2018-01-31 23:59:53",
+      "fit_pos_rate": 0.03155637521421799,
+      "val_rows": 86021,
+      "val_start": "2018-02-01 00:00:08",
+      "val_end": "2018-02-28 23:59:54",
+      "val_pos_rate": 0.04007161042071122,
+      "gap_rows": 101632,
+      "gap_start": "2018-03-01 00:00:02",
+      "gap_end": "2018-03-31 23:59:57",
+      "gap_pos_rate": 0.03954463161209068,
+      "test_rows": 83655,
+      "test_start": "2018-04-01 00:00:26",
+      "test_end": "2018-04-30 23:59:48",
+      "test_pos_rate": 0.03380551072858765
+    },
+    {
+      "split": "test_2018_05",
+      "fit_rows": 315927,
+      "fit_start": "2017-12-01 00:00:00",
+      "fit_end": "2018-02-28 23:59:54",
+      "fit_pos_rate": 0.03387491414155802,
+      "val_rows": 101632,
+      "val_start": "2018-03-01 00:00:02",
+      "val_end": "2018-03-31 23:59:57",
+      "val_pos_rate": 0.03954463161209068,
+      "gap_rows": 83655,
+      "gap_start": "2018-04-01 00:00:26",
+      "gap_end": "2018-04-30 23:59:48",
+      "gap_pos_rate": 0.03380551072858765,
+      "test_rows": 89326,
+      "test_start": "2018-05-01 00:00:10",
+      "test_end": "2018-05-31 23:58:51",
+      "test_pos_rate": 0.03486107068490697
+    }
+  ],
+  "total_wall_seconds": 2021.735295986,
+  "config": {
+    "dataset": "ieee_cis",
+    "data_path": "data/raw/ieee_fraud_detection/dataset.parquet",
+    "sha256": "22d1ab229422a9e3e9be460baa7b9198f98fbb7ce13271603c505d6a515bb3da",
+    "time_col": "Transaction_date",
+    "target_col": "isFraud",
+    "id_cols": [
+      "TransactionID"
+    ],
+    "exclude_cols": [
+      "TransactionID",
+      "Transaction_date",
+      "day",
+      "uid"
+    ],
+    "splits": [
+      {
+        "name": "test_2018_03",
+        "train_end": "2018-02-01",
+        "val_start": "2018-01-01",
+        "gap": [
+          "2018-02-01",
+          "2018-03-01"
+        ],
+        "test": [
+          "2018-03-01",
+          "2018-04-01"
+        ]
+      },
+      {
+        "name": "test_2018_04",
+        "train_end": "2018-03-01",
+        "val_start": "2018-02-01",
+        "gap": [
+          "2018-03-01",
+          "2018-04-01"
+        ],
+        "test": [
+          "2018-04-01",
+          "2018-05-01"
+        ]
+      },
+      {
+        "name": "test_2018_05",
+        "train_end": "2018-04-01",
+        "val_start": "2018-03-01",
+        "gap": [
+          "2018-04-01",
+          "2018-05-01"
+        ],
+        "test": [
+          "2018-05-01",
+          "2018-06-01"
+        ]
+      }
+    ],
+    "tuning": {
+      "origin": "test_2018_03",
+      "fit_before": "2018-01-01",
+      "val": [
+        "2018-01-01",
+        "2018-02-01"
+      ],
+      "lgbm_trials": 50,
+      "xgb_trials": 50,
+      "catboost_trials": 25,
+      "logreg_C_grid": [
+        0.0001,
+        0.0003,
+        0.001,
+        0.003,
+        0.01,
+        0.03,
+        0.1,
+        0.3,
+        1.0,
+        3.0
+      ]
+    },
+    "seeds": [
+      0,
+      1
+    ],
+    "costs": {
+      "c_fn": 10.0,
+      "c_fp": 1.0,
+      "review_rate": 0.05
+    },
+    "metrics": {
+      "ece_bins": 15,
+      "logloss_clip": 1e-06,
+      "bootstrap_blocks": "week",
+      "bootstrap_replicates": 2000,
+      "bootstrap_alpha": 0.05
+    },
+    "tfm_context_rows": 50000
+  }
+}

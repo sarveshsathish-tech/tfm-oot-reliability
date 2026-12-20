@@ -1,0 +1,560 @@
+{
+  "replicates": 500,
+  "block": "week (7-day blocks from test start)",
+  "ci": "95% percentile",
+  "paired": "same resampled weekly blocks for both models",
+  "results": {
+    "test_2018_03__seed0__roc_auc": {
+      "n_blocks": 5,
+      "n_replicates": 500,
+      "models": {
+        "lightgbm": {
+          "estimate": 0.8780214205751145,
+          "ci_low": 0.8646538323412828,
+          "ci_high": 0.8896510340743734
+        },
+        "logreg": {
+          "estimate": 0.8351856118308391,
+          "ci_low": 0.8109233554780828,
+          "ci_high": 0.8567780983493858
+        }
+      },
+      "paired_diff": {
+        "lightgbm - logreg": {
+          "estimate": 0.042835808744275394,
+          "ci_low": 0.03205024728583061,
+          "ci_high": 0.053103170016882174
+        }
+      }
+    },
+    "test_2018_03__seed0__pr_auc": {
+      "n_blocks": 5,
+      "n_replicates": 500,
+      "models": {
+        "lightgbm": {
+          "estimate": 0.49772768479410245,
+          "ci_low": 0.45368893342128735,
+          "ci_high": 0.5539250339438141
+        },
+        "logreg": {
+          "estimate": 0.4192527243907237,
+          "ci_low": 0.3554063469313418,
+          "ci_high": 0.488634319396453
+        }
+      },
+      "paired_diff": {
+        "lightgbm - logreg": {
+          "estimate": 0.07847496040337876,
+          "ci_low": 0.05793525802351464,
+          "ci_high": 0.09646103488497032
+        }
+      }
+    },
+    "test_2018_03__seed0__brier": {
+      "n_blocks": 5,
+      "n_replicates": 500,
+      "models": {
+        "lightgbm": {
+          "estimate": 0.026814903375653374,
+          "ci_low": 0.02443652667250586,
+          "ci_high": 0.03003843108624307
+        },
+        "logreg": {
+          "estimate": 0.028625469738920002,
+          "ci_low": 0.0264010934762377,
+          "ci_high": 0.031888762502043935
+        }
+      },
+      "paired_diff": {
+        "lightgbm - logreg": {
+          "estimate": -0.0018105663632666281,
+          "ci_low": -0.0022453855270524355,
+          "ci_high": -0.0013537312387622985
+        }
+      }
+    },
+    "test_2018_03__seed0__ece_15_equal_mass": {
+      "n_blocks": 5,
+      "n_replicates": 500,
+      "models": {
+        "lightgbm": {
+          "estimate": 0.014287034351805127,
+          "ci_low": 0.012770885233204384,
+          "ci_high": 0.01623752667380533
+        },
+        "logreg": {
+          "estimate": 0.011563265120747297,
+          "ci_low": 0.010124428937148005,
+          "ci_high": 0.014865492865100978
+        }
+      },
+      "paired_diff": {
+        "lightgbm - logreg": {
+          "estimate": 0.00272376923105783,
+          "ci_low": 0.0014130379676573577,
+          "ci_high": 0.0036289616730099702
+        }
+      }
+    },
+    "test_2018_03__seed1__roc_auc": {
+      "n_blocks": 5,
+      "n_replicates": 500,
+      "models": {
+        "lightgbm": {
+          "estimate": 0.8741792960240106,
+          "ci_low": 0.8585840097928711,
+          "ci_high": 0.887000219971579
+        },
+        "logreg": {
+          "estimate": 0.8351856118308391,
+          "ci_low": 0.8109233554780828,
+          "ci_high": 0.8567780983493858
+        }
+      },
+      "paired_diff": {
+        "lightgbm - logreg": {
+          "estimate": 0.03899368419317151,
+          "ci_low": 0.030215866515387213,
+          "ci_high": 0.047283260229283836
+        }
+      }
+    },
+    "test_2018_03__seed1__pr_auc": {
+      "n_blocks": 5,
+      "n_replicates": 500,
+      "models": {
+        "lightgbm": {
+          "estimate": 0.48853390377923445,
+          "ci_low": 0.4446632571447026,
+          "ci_high": 0.5444331701578227
+        },
+        "logreg": {
+          "estimate": 0.4192527243907237,
+          "ci_low": 0.3554063469313418,
+          "ci_high": 0.488634319396453
+        }
+      },
+      "paired_diff": {
+        "lightgbm - logreg": {
+          "estimate": 0.06928117938851075,
+          "ci_low": 0.049179955807180153,
+          "ci_high": 0.0860871062844466
+        }
+      }
+    },
+    "test_2018_03__seed1__brier": {
+      "n_blocks": 5,
+      "n_replicates": 500,
+      "models": {
+        "lightgbm": {
+          "estimate": 0.026941279954354733,
+          "ci_low": 0.02450589324620327,
+          "ci_high": 0.030274261778672536
+        },
+        "logreg": {
+          "estimate": 0.028625469738920002,
+          "ci_low": 0.0264010934762377,
+          "ci_high": 0.031888762502043935
+        }
+      },
+      "paired_diff": {
+        "lightgbm - logreg": {
+          "estimate": -0.0016841897845652695,
+          "ci_low": -0.0020986718239197847,
+          "ci_high": -0.0012556258842514364
+        }
+      }
+    },
+    "test_2018_03__seed1__ece_15_equal_mass": {
+      "n_blocks": 5,
+      "n_replicates": 500,
+      "models": {
+        "lightgbm": {
+          "estimate": 0.013477188750742816,
+          "ci_low": 0.011939064297664165,
+          "ci_high": 0.015433015020389573
+        },
+        "logreg": {
+          "estimate": 0.011563265120747297,
+          "ci_low": 0.010124428937148005,
+          "ci_high": 0.014865492865100978
+        }
+      },
+      "paired_diff": {
+        "lightgbm - logreg": {
+          "estimate": 0.001913923629995519,
+          "ci_low": 0.0006607956631289745,
+          "ci_high": 0.002884460413922707
+        }
+      }
+    },
+    "test_2018_04__seed0__roc_auc": {
+      "n_blocks": 5,
+      "n_replicates": 500,
+      "models": {
+        "lightgbm": {
+          "estimate": 0.8884541746302969,
+          "ci_low": 0.8736813845676988,
+          "ci_high": 0.899906847733778
+        },
+        "logreg": {
+          "estimate": 0.8422010617644625,
+          "ci_low": 0.8221290892633023,
+          "ci_high": 0.8573576306898316
+        }
+      },
+      "paired_diff": {
+        "lightgbm - logreg": {
+          "estimate": 0.046253112865834334,
+          "ci_low": 0.04069976399568661,
+          "ci_high": 0.056611123964747864
+        }
+      }
+    },
+    "test_2018_04__seed0__pr_auc": {
+      "n_blocks": 5,
+      "n_replicates": 500,
+      "models": {
+        "lightgbm": {
+          "estimate": 0.464300253318249,
+          "ci_low": 0.3817507219064167,
+          "ci_high": 0.5423362081726404
+        },
+        "logreg": {
+          "estimate": 0.3738240951037847,
+          "ci_low": 0.2910635381352825,
+          "ci_high": 0.4458617584754939
+        }
+      },
+      "paired_diff": {
+        "lightgbm - logreg": {
+          "estimate": 0.09047615821446425,
+          "ci_low": 0.08285032458193092,
+          "ci_high": 0.10684930958870875
+        }
+      }
+    },
+    "test_2018_04__seed0__brier": {
+      "n_blocks": 5,
+      "n_replicates": 500,
+      "models": {
+        "lightgbm": {
+          "estimate": 0.023552489644770427,
+          "ci_low": 0.019566025240475838,
+          "ci_high": 0.02659971897845282
+        },
+        "logreg": {
+          "estimate": 0.025784394873411536,
+          "ci_low": 0.022176435245586153,
+          "ci_high": 0.0288142753199479
+        }
+      },
+      "paired_diff": {
+        "lightgbm - logreg": {
+          "estimate": -0.002231905228641109,
+          "ci_low": -0.002652495967623427,
+          "ci_high": -0.0018155498953246142
+        }
+      }
+    },
+    "test_2018_04__seed0__ece_15_equal_mass": {
+      "n_blocks": 5,
+      "n_replicates": 500,
+      "models": {
+        "lightgbm": {
+          "estimate": 0.007558858227972921,
+          "ci_low": 0.00477682569051752,
+          "ci_high": 0.010981942010825715
+        },
+        "logreg": {
+          "estimate": 0.007822895424373304,
+          "ci_low": 0.00535706467151663,
+          "ci_high": 0.010381695064615747
+        }
+      },
+      "paired_diff": {
+        "lightgbm - logreg": {
+          "estimate": -0.0002640371964003829,
+          "ci_low": -0.0029931316985206576,
+          "ci_high": 0.0020424882335962984
+        }
+      }
+    },
+    "test_2018_04__seed1__roc_auc": {
+      "n_blocks": 5,
+      "n_replicates": 500,
+      "models": {
+        "lightgbm": {
+          "estimate": 0.8892013941138082,
+          "ci_low": 0.8738898502615277,
+          "ci_high": 0.8993830066360317
+        },
+        "logreg": {
+          "estimate": 0.8422010617644625,
+          "ci_low": 0.8221290892633023,
+          "ci_high": 0.8573576306898316
+        }
+      },
+      "paired_diff": {
+        "lightgbm - logreg": {
+          "estimate": 0.04700033234934564,
+          "ci_low": 0.0392221868884083,
+          "ci_high": 0.0585941094201301
+        }
+      }
+    },
+    "test_2018_04__seed1__pr_auc": {
+      "n_blocks": 5,
+      "n_replicates": 500,
+      "models": {
+        "lightgbm": {
+          "estimate": 0.45599949237934373,
+          "ci_low": 0.38377556827909554,
+          "ci_high": 0.530906015056676
+        },
+        "logreg": {
+          "estimate": 0.3738240951037847,
+          "ci_low": 0.2910635381352825,
+          "ci_high": 0.4458617584754939
+        }
+      },
+      "paired_diff": {
+        "lightgbm - logreg": {
+          "estimate": 0.082175397275559,
+          "ci_low": 0.07462466285012219,
+          "ci_high": 0.09934096141736942
+        }
+      }
+    },
+    "test_2018_04__seed1__brier": {
+      "n_blocks": 5,
+      "n_replicates": 500,
+      "models": {
+        "lightgbm": {
+          "estimate": 0.02377132218628685,
+          "ci_low": 0.019909857801745173,
+          "ci_high": 0.026946889366317783
+        },
+        "logreg": {
+          "estimate": 0.025784394873411536,
+          "ci_low": 0.022176435245586153,
+          "ci_high": 0.0288142753199479
+        }
+      },
+      "paired_diff": {
+        "lightgbm - logreg": {
+          "estimate": -0.0020130726871246847,
+          "ci_low": -0.002525288599531963,
+          "ci_high": -0.0016061310456998677
+        }
+      }
+    },
+    "test_2018_04__seed1__ece_15_equal_mass": {
+      "n_blocks": 5,
+      "n_replicates": 500,
+      "models": {
+        "lightgbm": {
+          "estimate": 0.007768135578883164,
+          "ci_low": 0.004627530523077809,
+          "ci_high": 0.010980704863353046
+        },
+        "logreg": {
+          "estimate": 0.007822895424373304,
+          "ci_low": 0.00535706467151663,
+          "ci_high": 0.010381695064615747
+        }
+      },
+      "paired_diff": {
+        "lightgbm - logreg": {
+          "estimate": -5.4759845490139417e-05,
+          "ci_low": -0.0032778484746816246,
+          "ci_high": 0.0022665724413331654
+        }
+      }
+    },
+    "test_2018_05__seed0__roc_auc": {
+      "n_blocks": 5,
+      "n_replicates": 500,
+      "models": {
+        "lightgbm": {
+          "estimate": 0.8900947220636163,
+          "ci_low": 0.8756728251630403,
+          "ci_high": 0.9014582570523042
+        },
+        "logreg": {
+          "estimate": 0.8287032182261284,
+          "ci_low": 0.8122967179784719,
+          "ci_high": 0.8449885953981132
+        }
+      },
+      "paired_diff": {
+        "lightgbm - logreg": {
+          "estimate": 0.061391503837487926,
+          "ci_low": 0.052368308282218966,
+          "ci_high": 0.06804295638250972
+        }
+      }
+    },
+    "test_2018_05__seed0__pr_auc": {
+      "n_blocks": 5,
+      "n_replicates": 500,
+      "models": {
+        "lightgbm": {
+          "estimate": 0.46539695207502335,
+          "ci_low": 0.4134151409227597,
+          "ci_high": 0.5274970905575983
+        },
+        "logreg": {
+          "estimate": 0.18918182871167913,
+          "ci_low": 0.12959666728567618,
+          "ci_high": 0.3769174691490065
+        }
+      },
+      "paired_diff": {
+        "lightgbm - logreg": {
+          "estimate": 0.2762151233633442,
+          "ci_low": 0.1326878201891823,
+          "ci_high": 0.3021963148122053
+        }
+      }
+    },
+    "test_2018_05__seed0__brier": {
+      "n_blocks": 5,
+      "n_replicates": 500,
+      "models": {
+        "lightgbm": {
+          "estimate": 0.024359728507824373,
+          "ci_low": 0.021344787812298385,
+          "ci_high": 0.028106504071735067
+        },
+        "logreg": {
+          "estimate": 0.03891186622644947,
+          "ci_low": 0.025665913005603135,
+          "ci_high": 0.05865101970822902
+        }
+      },
+      "paired_diff": {
+        "lightgbm - logreg": {
+          "estimate": -0.014552137718625093,
+          "ci_low": -0.031732285975620146,
+          "ci_high": -0.003979680202226046
+        }
+      }
+    },
+    "test_2018_05__seed0__ece_15_equal_mass": {
+      "n_blocks": 5,
+      "n_replicates": 500,
+      "models": {
+        "lightgbm": {
+          "estimate": 0.006908416886162725,
+          "ci_low": 0.003637278097278231,
+          "ci_high": 0.014325060998280084
+        },
+        "logreg": {
+          "estimate": 0.02005805688396289,
+          "ci_low": 0.009332637000884242,
+          "ci_high": 0.0390069074477398
+        }
+      },
+      "paired_diff": {
+        "lightgbm - logreg": {
+          "estimate": -0.013149639997800165,
+          "ci_low": -0.025370676049261572,
+          "ci_high": -0.0034011607094615727
+        }
+      }
+    },
+    "test_2018_05__seed1__roc_auc": {
+      "n_blocks": 5,
+      "n_replicates": 500,
+      "models": {
+        "lightgbm": {
+          "estimate": 0.8909003044309436,
+          "ci_low": 0.8780124502816822,
+          "ci_high": 0.8996499559639115
+        },
+        "logreg": {
+          "estimate": 0.8287032182261284,
+          "ci_low": 0.8122967179784719,
+          "ci_high": 0.8449885953981132
+        }
+      },
+      "paired_diff": {
+        "lightgbm - logreg": {
+          "estimate": 0.06219708620481523,
+          "ci_low": 0.05233820498802155,
+          "ci_high": 0.07100086301992636
+        }
+      }
+    },
+    "test_2018_05__seed1__pr_auc": {
+      "n_blocks": 5,
+      "n_replicates": 500,
+      "models": {
+        "lightgbm": {
+          "estimate": 0.4806287470456516,
+          "ci_low": 0.440370637299163,
+          "ci_high": 0.5278161210070058
+        },
+        "logreg": {
+          "estimate": 0.18918182871167913,
+          "ci_low": 0.12959666728567618,
+          "ci_high": 0.3769174691490065
+        }
+      },
+      "paired_diff": {
+        "lightgbm - logreg": {
+          "estimate": 0.2914469183339725,
+          "ci_low": 0.13721334519887496,
+          "ci_high": 0.3232485376435799
+        }
+      }
+    },
+    "test_2018_05__seed1__brier": {
+      "n_blocks": 5,
+      "n_replicates": 500,
+      "models": {
+        "lightgbm": {
+          "estimate": 0.023656725484387214,
+          "ci_low": 0.02139354145721812,
+          "ci_high": 0.026467653175423555
+        },
+        "logreg": {
+          "estimate": 0.03891186622644947,
+          "ci_low": 0.025665913005603135,
+          "ci_high": 0.05865101970822902
+        }
+      },
+      "paired_diff": {
+        "lightgbm - logreg": {
+          "estimate": -0.015255140742062252,
+          "ci_low": -0.0335114023183168,
+          "ci_high": -0.0040368455698751166
+        }
+      }
+    },
+    "test_2018_05__seed1__ece_15_equal_mass": {
+      "n_blocks": 5,
+      "n_replicates": 500,
+      "models": {
+        "lightgbm": {
+          "estimate": 0.005126597317089856,
+          "ci_low": 0.003028998995370945,
+          "ci_high": 0.009190715161444995
+        },
+        "logreg": {
+          "estimate": 0.02005805688396289,
+          "ci_low": 0.009332637000884242,
+          "ci_high": 0.0390069074477398
+        }
+      },
+      "paired_diff": {
+        "lightgbm - logreg": {
+          "estimate": -0.014931459566873034,
+          "ci_low": -0.029396309455272485,
+          "ci_high": -0.004442428976877784
+        }
+      }
+    }
+  }
+}

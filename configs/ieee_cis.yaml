@@ -1,0 +1,52 @@
+dataset: ieee_cis
+data_path: data/raw/ieee_fraud_detection/dataset.parquet
+sha256: 22d1ab229422a9e3e9be460baa7b9198f98fbb7ce13271603c505d6a515bb3da
+time_col: Transaction_date
+target_col: isFraud
+id_cols: [TransactionID]
+# Excluded from model inputs: IDs, absolute time, and uid (see docs/ieee_cis_feature_audit.md)
+exclude_cols: [TransactionID, Transaction_date, day, uid]
+
+# BeyondArena forward splits: test = one calendar month, preceded by a 1-month planning gap.
+splits:
+  - name: test_2018_03
+    train_end: "2018-02-01"      # train: 2017-12-01 .. 2018-01-31
+    val_start: "2018-01-01"      # threshold-selection window: last labeled train month
+    gap: ["2018-02-01", "2018-03-01"]
+    test: ["2018-03-01", "2018-04-01"]
+  - name: test_2018_04
+    train_end: "2018-03-01"
+    val_start: "2018-02-01"
+    gap: ["2018-03-01", "2018-04-01"]
+    test: ["2018-04-01", "2018-05-01"]
+  - name: test_2018_05
+    train_end: "2018-04-01"
+    val_start: "2018-03-01"
+    gap: ["2018-04-01", "2018-05-01"]
+    test: ["2018-05-01", "2018-06-01"]
+
+# Tuning happens once, on the first origin, with a forward validation month inside past data.
+tuning:
+  origin: test_2018_03
+  fit_before: "2018-01-01"       # Dec 2017
+  val: ["2018-01-01", "2018-02-01"]  # Jan 2018
+  lgbm_trials: 50
+  xgb_trials: 50
+  catboost_trials: 25
+  logreg_C_grid: [1.0e-4, 3.0e-4, 1.0e-3, 3.0e-3, 1.0e-2, 3.0e-2, 1.0e-1, 3.0e-1, 1.0, 3.0]
+
+seeds: [0, 1]
+
+costs:
+  c_fn: 10.0
+  c_fp: 1.0
+  review_rate: 0.05
+
+metrics:
+  ece_bins: 15
+  logloss_clip: 1.0e-6
+  bootstrap_blocks: week
+  bootstrap_replicates: 2000
+  bootstrap_alpha: 0.05
+
+tfm_context_rows: 50000
